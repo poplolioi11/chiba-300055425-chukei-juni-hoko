@@ -1,72 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader><fileDesc><titleStmt><title>《仲景十二法考》（權田直助，千葉大學附屬圖書館亥鼻分館，國書 300055425） / Chūkei jūnihō kō — Gonda Naosuke on Zhang Zhongjing&#x27;s Twelve Methods</title><editor>Chen-Yu Chu</editor></titleStmt><publicationStmt><publisher>Zenodo</publisher><idno type="DOI">10.5281/zenodo.25419140</idno><availability><p>Editorial material CC BY 4.0. See LICENSE.md.</p></availability></publicationStmt><sourceDesc><p>「仲景十二法考」（千葉大学附属図書館所蔵・提供）を翻刻・編集。 <ref target="https://kokusho.nijl.ac.jp/biblio/300055425">81468</ref></p></sourceDesc></fileDesc><encodingDesc><editorialDecl><p>〖 〗表示暫讀，□ 表示未辨，〔 〕內為小字或訓點，｜分隔並行小字，從右讀起。序文接欄，表內分項，未增補現代句讀。 ab represents a prose column or a table entry. Small type is encoded with hi, uncertainty with unclear.</p></editorialDecl></encodingDesc></teiHeader><text><body><div><head>仲景十二法考</head><pb n="001" facs="https://kokusho.nijl.ac.jp/biblio/300055425/canvas/0"/>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader><fileDesc><titleStmt><title>《仲景十二法考》（權田直助，千葉大學附屬圖書館亥鼻分館，國書 300055425） / Chūkei jūnihō kō — Gonda Naosuke on Zhang Zhongjing&#x27;s Twelve Methods</title><editor>Chen-Yu Chu</editor></titleStmt><publicationStmt><publisher>Zenodo</publisher><idno type="DOI">10.5281/zenodo.25419493</idno><availability><p>Editorial material CC BY 4.0. See LICENSE.md.</p></availability></publicationStmt><sourceDesc><p>「仲景十二法考」（千葉大学附属図書館所蔵・提供）を翻刻・編集。 <ref target="https://kokusho.nijl.ac.jp/biblio/300055425">81468</ref></p></sourceDesc></fileDesc><encodingDesc><editorialDecl><p>〖 〗表示暫讀，□ 表示未辨，〔 〕內為小字或訓點，｜分隔並行小字，從右讀起。序文接欄，表內分項，未增補現代句讀。 ab represents a prose column or a table entry. Small type is encoded with hi, uncertainty with unclear.</p></editorialDecl></encodingDesc></teiHeader><text><body><div><head>仲景十二法考</head><pb n="001" facs="https://kokusho.nijl.ac.jp/biblio/300055425/canvas/0"/>
 <pb n="002" facs="https://kokusho.nijl.ac.jp/biblio/300055425/canvas/1"/>
 <pb n="003" facs="https://kokusho.nijl.ac.jp/biblio/300055425/canvas/2"/>
 <ab xml:id="c003L01" type="column" n="L01">仲景十二法考　權田直助　識</ab>
 <ab xml:id="c003L02" type="column" n="L02">予嘗て衆醫の傷寒金匱の二書に注せるを見。また其</ab>
-<ab xml:id="c003L03" type="column" n="L03">説を聞に。攙入を刪り。正文を擇み。章句を正し。段節を</ab>
+<ab xml:id="c003L03" type="column" n="L03">説を聞に。<unclear>攙</unclear>入を刪<unclear>り</unclear>。正文を擇み。章句を正し。段節を</ab>
 <ab xml:id="c003L04" type="column" n="L04">分ち。脉證の疑途を明らにし。疾病の轉機を辨し。方法</ab>
 <ab xml:id="c003L05" type="column" n="L05">の微旨を論じ。文義了然。事理分明にして。餘蘊なきが</ab>
-<ab xml:id="c003L06" type="column" n="L06">如し。然ハ何れども其治法に至りては。唯汗吐下の三</ab>
-<ab xml:id="c003L07" type="column" n="L07">法を論ずるのみにて。其他は一も言ものなし。予其徒</ab>
-<ab xml:id="c003L08" type="column" n="L08">にあらざれども。はやく二書を讀み。且其方法を考る</ab>
+<ab xml:id="c003L06" type="column" n="L06">如し。然ハ何<unclear>れど</unclear>も其治法に至りては。唯汗吐下の三</ab>
+<ab xml:id="c003L07" type="column" n="L07">法を論ずるのみにて。其他を一も言<unclear>もの</unclear>なし。予其徒</ab>
+<ab xml:id="c003L08" type="column" n="L08">にあら<unclear>ざれ</unclear>ども。はやく二書を讀み。且其方法を考る</ab>
 <pb n="004" facs="https://kokusho.nijl.ac.jp/biblio/300055425/canvas/3"/>
 <ab xml:id="c004R01" type="column" n="R01">に。柴胡白虎五苓猪苓理中建中瀉心諸湯の類の如き。</ab>
 <ab xml:id="c004R02" type="column" n="R02">汗吐下に關らざるもの。其半に過ぐ。是等。唯其脉證に</ab>
-<ab xml:id="c004R03" type="column" n="R03">其方を與へバ愈るといへるはのみにや。若然もあらバ。</ab>
-<ab xml:id="c004R04" type="column" n="R04">汗吐下すべき方ありとも。唯に其脉證の者は。其方を與</ab>
+<ab xml:id="c004R03" type="column" n="R03">其方を與へバ愈るといへるのみにや。若然もあらバ。</ab>
+<ab xml:id="c004R04" type="column" n="R04">汗吐下す<unclear>る</unclear>方ありとも。唯に其脉證の者を。其方を與</ab>
 <ab xml:id="c004R05" type="column" n="R05">べしといひてあるべきに。さハあらずして。汗吐下す</ab>
-<ab xml:id="c004R06" type="column" n="R06">べしと言へるをもて見れば。其他の方も。何々すべし</ab>
-<ab xml:id="c004R07" type="column" n="R07">といへるは法あらずてはえありぬことなるを。然あら</ab>
-<ab xml:id="c004R08" type="column" n="R08">ぬはいとも〳〵疑ハしき事なり。故<hi rend="small">レ</hi>まゐ立かへりて</ab>
-<ab xml:id="c004R09" type="column" n="R09">二書を讀みてしにいさゝか思得る所あり。それはまづ</ab>
-<ab xml:id="c004L01" type="column" n="L01">傷寒論<hi rend="small">太陽｜下篇</hi>に。利不<hi rend="small">レ</hi>止者<hi rend="small">ハ</hi>當<hi rend="small">ニ</hi><hi rend="small">レ</hi>利<hi rend="small">ス</hi><hi rend="small">二</hi>其小便<hi rend="small">ヲ</hi><hi rend="small">一</hi>。また<hi rend="small">少陰｜篇に</hi>少陰病</ab>
+<ab xml:id="c004R06" type="column" n="R06">べしと言へるをもて見れバ。其他の方も。何々すべし</ab>
+<ab xml:id="c004R07" type="column" n="R07">といへる法あらずてはえあらぬことなるを。然あら</ab>
+<ab xml:id="c004R08" type="column" n="R08">ぬはいとも〳〵疑ハしき事なり。故<hi rend="small">レ</hi>また立かへりて</ab>
+<ab xml:id="c004R09" type="column" n="R09">二書を讀みてしにいさゝか思得る所あり。そ<unclear>はまづ</unclear></ab>
+<ab xml:id="c004L01" type="column" n="L01">傷寒論<hi rend="small">太陽｜下篇</hi>に。利不<hi rend="small">レ</hi>止者<hi rend="small">ハ</hi>當<hi rend="small">ニ</hi><hi rend="small">シレ</hi>利<hi rend="small">ス</hi><hi rend="small">二</hi>其小便<hi rend="small">ヲ</hi><hi rend="small">一</hi>。また<hi rend="small">少陰｜篇に</hi>少陰病</ab>
 <ab xml:id="c004L02" type="column" n="L02">脉沉者<hi rend="small">ハ</hi>急<hi rend="small">ニ</hi>温<hi rend="small">ム</hi><hi rend="small">レ</hi>之<hi rend="small">ヲ</hi>。はた膈上有<hi rend="small">二</hi>寒飲<hi rend="small">一</hi>。乾嘔<hi rend="small">スル</hi>者。不<hi rend="small">レ</hi>可<hi rend="small">レ</hi>吐<hi rend="small">ス</hi>也。急<hi rend="small">ニ</hi>温<hi rend="small">ム</hi></ab>
-<ab xml:id="c004L03" type="column" n="L03"><hi rend="small">レ</hi>之<hi rend="small">ヲ</hi>。といひ。金匱要略<hi rend="small">痰飲｜篇</hi>に。短氣有<hi rend="small">二</hi>微飲<hi rend="small">一</hi>。當<hi rend="small">ニ</hi><hi rend="small">下</hi>從<hi rend="small">二</hi>小便<hi rend="small">一</hi>去<hi rend="small">上レ</hi>之<hi rend="small">ヲ</hi>。</ab>
+<ab xml:id="c004L03" type="column" n="L03"><hi rend="small">レ</hi>之<hi rend="small">ヲ</hi>。といひ。金匱要略<hi rend="small">痰飲｜篇</hi>に。短氣有<hi rend="small">二</hi>微飲<hi rend="small">一</hi>。當<hi rend="small">ニ</hi><hi rend="small">シ下</hi>從<hi rend="small">二</hi>小便<hi rend="small">一</hi>去<hi rend="small">上レ</hi>之<hi rend="small">ヲ</hi>。</ab>
 <ab xml:id="c004L04" type="column" n="L04">また<hi rend="small">痙濕暍篇白朮｜附子湯の方後</hi>朮附竝<hi rend="small">ニ</hi>走<hi rend="small">リテ</hi><hi rend="small">二</hi>皮中<hi rend="small">ニ</hi><hi rend="small">一</hi>逐<hi rend="small">二</hi>水氣<hi rend="small">ヲ</hi><hi rend="small">一</hi>。などあるは。</ab>
 <ab xml:id="c004L05" type="column" n="L05">或ハ利し。或ハ温め。或は逐て。病を治る法を示せるも</ab>
-<ab xml:id="c004L06" type="column" n="L06">のと見えたり。斯<hi rend="small">カヽレ</hi>在バ其他。仲景の言げる所といふと</ab>
-<ab xml:id="c004L07" type="column" n="L07">も。皆如此法あることにて。唯其脉證は其方にて治す</ab>
-<ab xml:id="c004L08" type="column" n="L08">べしといへるのみに非ざること。推て知られたり。但仲</ab>
+<ab xml:id="c004L06" type="column" n="L06">のと見えたり。斯<hi rend="small">カヽレ</hi>在バ其他。仲景の言<unclear>ざ</unclear>る所といふと</ab>
+<ab xml:id="c004L07" type="column" n="L07">も。皆如此法あることにて。唯其脉證を其方にて治す</ab>
+<ab xml:id="c004L08" type="column" n="L08"><unclear>べし</unclear>といへるのみに非ざること。推て知られたり。但仲</ab>
 <ab xml:id="c004L09" type="column" n="L09">景。汗吐下を專に論ずるものは。汗吐下は治法の樞要</ab>
 <pb n="005" facs="https://kokusho.nijl.ac.jp/biblio/300055425/canvas/4"/>
 <ab xml:id="c005R01" type="column" n="R01">にして。治術の機活。これを得ると否とにあり。且毫も</ab>
-<ab xml:id="c005R02" type="column" n="R02">これを誤れバ。病愈げるのみならず。百變これより起</ab>
-<ab xml:id="c005R03" type="column" n="R03">り。動もすれバ。生靈を過るに至る故なるべし。故<hi rend="small">レ</hi>不<hi rend="small">レ</hi>可</ab>
+<ab xml:id="c005R02" type="column" n="R02">これを誤れバ。病愈<unclear>ざ</unclear>るのみならず。百變これ<unclear>より</unclear>起</ab>
+<ab xml:id="c005R03" type="column" n="R03">り。動もすれバ。生靈を過<unclear>つ</unclear>に至る故なるべし。故<hi rend="small">レ</hi>不<hi rend="small">レ</hi>可</ab>
 <ab xml:id="c005R04" type="column" n="R04"><hi rend="small">レ</hi>發<hi rend="small">レ</hi>汗。不<hi rend="small">レ</hi>可<hi rend="small">レ</hi>吐。不<hi rend="small">レ</hi>可<hi rend="small">レ</hi>下。また汗出病差停<hi rend="small">二</hi>後服<hi rend="small">一</hi>。得<hi rend="small">レ</hi>吐止<hi rend="small">二</hi>後服<hi rend="small">一</hi>。</ab>
-<ab xml:id="c005R05" type="column" n="R05">得<hi rend="small">二</hi>快利<hi rend="small">一</hi>止<hi rend="small">二</hi>後服<hi rend="small">一</hi>など。殊更に禁戒を立しものと見えた</ab>
+<ab xml:id="c005R05" type="column" n="R05">得<hi rend="small">二</hi>快利<hi rend="small">一</hi>止<hi rend="small">二</hi>後服<hi rend="small">一</hi>など。殊更に禁戒を立<unclear>し</unclear>ものと見えた</ab>
 <ab xml:id="c005R06" type="column" n="R06">り。猶按に。其他の治法の如きは。古くも後世に所謂。七</ab>
 <ab xml:id="c005R07" type="column" n="R07">方十劑などの如き法ありて。普通のことにて。殊更に</ab>
-<ab xml:id="c005R08" type="column" n="R08">言までもなかりし故に。略せりしを知べからず。さて</ab>
+<ab xml:id="c005R08" type="column" n="R08">言までもなかりし故に。略せ<unclear>りし</unclear>を知べからず。さて</ab>
 <ab xml:id="c005R09" type="column" n="R09">予が思所をもていへバ。汗吐下瀉利温清緩散收潤逐</ab>
-<ab xml:id="c005L01" type="column" n="L01">の十二なり。そのまづ。汗吐下ハ措て。以下八法の義を</ab>
-<ab xml:id="c005L02" type="column" n="L02">言はむに瀉は瀉心の瀉にて。苦味の物をもて心胸を</ab>
-<ab xml:id="c005L03" type="column" n="L03">上衝するものを推降すをいふ。後世のものに於てハ。入</ab>
+<ab xml:id="c005L01" type="column" n="L01">の十二なり。そ<unclear>は</unclear>まづ。汗吐下ハ措て。以下八法の義を</ab>
+<ab xml:id="c005L02" type="column" n="L02">言はむに瀉は瀉心の瀉にて。苦味の物をもて心胸<unclear>を</unclear></ab>
+<ab xml:id="c005L03" type="column" n="L03">上衝するものを推降すをいふ。後世のもの<unclear>に於てハ</unclear>。入</ab>
 <ab xml:id="c005L04" type="column" n="L04">門<hi rend="small">本艸總｜括篇</hi>に。辛散。酸收。淡滲泄。鹹軟。苦瀉。甘緩とある。瀉</ab>
-<ab xml:id="c005L05" type="column" n="L05">の意をも思べし。<hi rend="small">素問藏氣法時論に。辛散。酸收。甘緩。｜苦堅。鹹耎とある。苦堅は叶ハず。</hi>利</ab>
+<ab xml:id="c005L05" type="column" n="L05">の意をも思べし。<hi rend="small">素問藏氣法時論に。辛散。酸收。甘緩。｜苦堅。鹹耎とある。苦堅と叶ハず。</hi>利</ab>
 <ab xml:id="c005L06" type="column" n="L06">は上にいへる利<hi rend="small">二</hi>小便<hi rend="small">一</hi>の利にて。淡味の物をもて順ら</ab>
 <ab xml:id="c005L07" type="column" n="L07">して小便を利するを云ふ。こも亦入門に淡味滲泄と</ab>
 <ab xml:id="c005L08" type="column" n="L08">見え。はた素問<hi rend="small">至眞要｜大論</hi>に。淡味滲泄爲<hi rend="small">レ</hi>陽<hi rend="small">泄利也。滲｜泄小便也。</hi>とあ</ab>
 <ab xml:id="c005L09" type="column" n="L09">るを思べし。温は上にいへる脉沉者温<hi rend="small">レ</hi>之の温にて。辛</ab>
 <pb n="006" facs="https://kokusho.nijl.ac.jp/biblio/300055425/canvas/5"/>
-<ab xml:id="c006R01" type="column" n="R01">味の物。毒ある物などもて。皷動して氣血を進め。寒冷</ab>
+<ab xml:id="c006R01" type="column" n="R01">味の物。毒ある物などもて。鼓動して氣血を進め。寒冷</ab>
 <ab xml:id="c006R02" type="column" n="R02">を温るをいふ。素問<hi rend="small">至眞要｜大論</hi>に。寒者熱<hi rend="small">レ</hi>之。清者温<hi rend="small">レ</hi>之とあ</ab>
-<ab xml:id="c006R03" type="column" n="R03">るをも思べし。清緩散收潤の五は。仲景の言げる所な</ab>
-<ab xml:id="c006R04" type="column" n="R04">れバ。止ことを得ず。素問<hi rend="small">上に引ける｜文の續に</hi>に。熱者寒<hi rend="small">レ</hi>之。温者</ab>
+<ab xml:id="c006R03" type="column" n="R03">るをも思べし。清緩散收潤の五は。仲景の言<unclear>ざ</unclear>る所な</ab>
+<ab xml:id="c006R04" type="column" n="R04">れバ。止ことを得ず。素問<hi rend="small">上に引<unclear>け</unclear>る｜文の續に</hi>に。熱者寒<hi rend="small">レ</hi>之。温者</ab>
 <ab xml:id="c006R05" type="column" n="R05">清<hi rend="small">レ</hi>之。散者收<hi rend="small">レ</hi>之。抑者散<hi rend="small">レ</hi>之。燥者潤<hi rend="small">レ</hi>之。急者緩<hi rend="small">レ</hi>之とあるに</ab>
-<ab xml:id="c006R06" type="column" n="R06">據り。さて清ハ。苦味の物重質の物などもて。推鎭め</ab>
+<ab xml:id="c006R06" type="column" n="R06">據れり。さて清ハ。苦味の物重質の物などもて。推鎭め</ab>
 <ab xml:id="c006R07" type="column" n="R07">て熱を清<hi rend="small">サマ</hi>すをいふ。緩は。甘味の物をもて急を緩るを</ab>
 <ab xml:id="c006R08" type="column" n="R08">いふ。素問に。<hi rend="small">入門｜にも</hi>甘緩とあるを思べし。散は。辛味の物</ab>
 <ab xml:id="c006R09" type="column" n="R09">をもて抑結を散するをいふ。はた同書に。辛散とある</ab>
 <ab xml:id="c006L01" type="column" n="L01">を思べし。收ハ。酸味の物澁味の物などもて。收斂して</ab>
 <ab xml:id="c006L02" type="column" n="L02">散亂を收るをいふ。潤ハ。濕潤なる物をもて。乾燥を潤</ab>
-<ab xml:id="c006L03" type="column" n="L03">すをいふ。逐は。上に謂る。朮附竝<hi rend="small">二</hi>走<hi rend="small">二</hi>皮中<hi rend="small">一</hi>逐<hi rend="small">二</hi>水氣<hi rend="small">一</hi>の逐</ab>
+<ab xml:id="c006L03" type="column" n="L03">すをいふ。逐は。上に謂<unclear>る</unclear>。朮附竝<hi rend="small">ニ</hi>走<hi rend="small">二</hi>皮中<hi rend="small">一</hi>逐<hi rend="small">二</hi>水氣<hi rend="small">一</hi>の逐</ab>
 <ab xml:id="c006L04" type="column" n="L04">にて。有毒の物をもて。邪毒を逐除するをいふ。素問<hi rend="small">藏｜氣</hi></ab>
-<ab xml:id="c006L05" type="column" n="L05"><hi rend="small">法時｜論</hi>に。毒藥攻<hi rend="small">レ</hi>邪とあるをも思べきなり。あハれ志の</ab>
-<ab xml:id="c006L06" type="column" n="L06">十二法と。杜撰にハ似たれども。治病の術を明らかに</ab>
-<ab xml:id="c006L07" type="column" n="L07">せむには。如<hi rend="small">ク</hi>此バかりにも辨別をせずてハ。實事に臨み</ab>
+<ab xml:id="c006L05" type="column" n="L05"><hi rend="small">法時｜論</hi>に。毒藥攻<hi rend="small">レ</hi>邪とあるをも思べきなり。<unclear>あハれし</unclear>の</ab>
+<ab xml:id="c006L06" type="column" n="L06">十二法<unclear>と</unclear>。杜撰にハ似たれども。治病の術を明らかに</ab>
+<ab xml:id="c006L07" type="column" n="L07">せむには。如<hi rend="small">ク</hi>此バ<unclear>かり</unclear>にも辨別をせずてハ。實事に臨み</ab>
 <ab xml:id="c006L08" type="column" n="L08">て惑ハしからむとての老婆心に出たるになむ。さて</ab>
-<ab xml:id="c006L09" type="column" n="L09">仲景の方法を。十二法に配列して。證となしこと左の如し</ab>
+<ab xml:id="c006L09" type="column" n="L09">仲景の方法を。十二法に配列して。證とな<unclear>す</unclear>こと左の如し</ab>
 <pb n="007" facs="https://kokusho.nijl.ac.jp/biblio/300055425/canvas/6"/>
 <ab xml:id="c007L01" type="entry" n="L01">汗</ab>
 <ab xml:id="c007L02" type="entry" n="L02">桂枝湯<hi rend="small">脉浮者可發汗｜又曰可攻表</hi></ab>
@@ -89,7 +89,7 @@
 <ab xml:id="c008R03" type="entry" n="R03">麻黃附子細辛湯</ab>
 <ab xml:id="c008R04" type="entry" n="R04">小青龍湯<hi rend="small">表不解心｜下有水氣</hi></ab>
 <ab xml:id="c008R05" type="entry" n="R05">大青龍湯<hi rend="small">病溢飲者當發其汗大青龍湯主之小青｜龍湯亦主之又方後曰取微似汗</hi></ab>
-<ab xml:id="c008R06" type="entry" n="R06">防已黃耆湯<hi rend="small">坐被上又以一被繞｜腰以下温令微汗差</hi></ab>
+<ab xml:id="c008R06" type="entry" n="R06">防己黃耆湯<hi rend="small">坐被上又以一被繞｜腰以下温令微汗差</hi></ab>
 <ab xml:id="c008R07" type="entry" n="R07">麻黃湯<hi rend="small">方後曰覆｜取微似汗</hi></ab>
 <ab xml:id="c008R08" type="entry" n="R08">麻黃附子甘艸湯<hi rend="small">微發汗</hi></ab>
 <ab xml:id="c008R09" type="entry" n="R09">麻黃附子湯<hi rend="small">發其汗即已</hi></ab>
@@ -106,18 +106,18 @@
 <ab xml:id="c009L07" type="entry" n="L07">大黃甘遂湯<hi rend="small">少腹滿如敦狀└方｜後曰其血當下</hi></ab>
 <ab xml:id="c009L08" type="entry" n="L08">大黃硝石湯<hi rend="small">此爲表和裏實｜當下之</hi></ab>
 <ab xml:id="c009L09" type="entry" n="L09">大陷胸湯<hi rend="small">結胸└方後曰｜快利止後服</hi></ab>
-<ab xml:id="c009L10" type="entry" n="L10">柴胡加芒硝湯<hi rend="small">潮熱者｜實也</hi></ab>
+<ab xml:id="c009L10" type="entry" n="L10">柴胡加芒硝湯<hi rend="small">湖熱者｜實也</hi></ab>
 <ab xml:id="c009L11" type="entry" n="L11">大承氣湯<hi rend="small">腹滿痛者急下之└｜有燥屎者可攻</hi></ab>
 <ab xml:id="c009L12" type="entry" n="L12">桃核承氣湯<hi rend="small">少腹急結者｜乃可攻之</hi></ab>
 <ab xml:id="c009L13" type="entry" n="L13">厚朴七物湯<hi rend="small">腹滿</hi></ab>
 <ab xml:id="c009L14" type="entry" n="L14">大黃甘艸湯<hi rend="small">食已即吐</hi></ab>
 <ab xml:id="c009L15" type="entry" n="L15">大黃牡丹皮湯<hi rend="small">腸癰云々膿｜未成可下之</hi></ab>
-<ab xml:id="c009L16" type="entry" n="L16">橘皮大黃朴消湯<hi rend="small"><unclear>膾</unclear>食之在心胸之｜間云々速下除之</hi></ab>
+<ab xml:id="c009L16" type="entry" n="L16">橘皮大黃朴消湯<hi rend="small">鱠食之在心胸之｜間云々速下除之</hi></ab>
 <ab xml:id="c009L17" type="entry" n="L17">大陷胸丸<hi rend="small">結胸云々下之則和</hi></ab>
 <pb n="010" facs="https://kokusho.nijl.ac.jp/biblio/300055425/canvas/9"/>
 <ab xml:id="c010R01" type="entry" n="R01">十棗湯<hi rend="small">方後曰得快下利粥自養</hi></ab>
-<ab xml:id="c010R02" type="entry" n="R02">已椒歴黃丸<hi rend="small">腹滿</hi></ab>
-<ab xml:id="c010R03" type="entry" n="R03">木防已厺石膏加茯苓芒硝湯<hi rend="small">方後曰微利則愈</hi></ab>
+<ab xml:id="c010R02" type="entry" n="R02">己椒歴黃丸<hi rend="small">腹滿</hi></ab>
+<ab xml:id="c010R03" type="entry" n="R03">木防己厺石膏加茯苓芒硝湯<hi rend="small">方後曰微利則愈</hi></ab>
 <ab xml:id="c010R04" type="entry" n="R04">消礬散<hi rend="small">病隨大小便去</hi></ab>
 <ab xml:id="c010R05" type="entry" n="R05">抵當湯、<hi rend="small">下血乃愈</hi></ab>
 <ab xml:id="c010R06" type="entry" n="R06">下瘀血湯<hi rend="small">方後曰新血下｜如豚肝</hi></ab>
@@ -125,7 +125,7 @@
 <ab xml:id="c010R08" type="entry" n="R08">桂枝加大黃湯</ab>
 <ab xml:id="c010R09" type="entry" n="R09">麻子人丸<hi rend="small">大便則鞕</hi></ab>
 <ab xml:id="c010R10" type="entry" n="R10">抵當丸<hi rend="small">當下之</hi></ab>
-<ab xml:id="c010R11" type="entry" n="R11">大黃䗪蟲丸<hi rend="small">内有乾血｜肌膚甲錯</hi></ab>
+<ab xml:id="c010R11" type="entry" n="R11">大黃<unclear>䗪</unclear>蟲丸<hi rend="small">内有乾血｜肌膚甲錯</hi></ab>
 <ab xml:id="c010L01" type="entry" n="L01">瀉</ab>
 <ab xml:id="c010L02" type="entry" n="L02">瀉心湯<hi rend="small">心氣不定└｜心下痞</hi></ab>
 <ab xml:id="c010L03" type="entry" n="L03">附子瀉心湯<hi rend="small">心下痞</hi></ab>
@@ -149,7 +149,7 @@
 <ab xml:id="c011R03" type="entry" n="R03">梔子豉湯<hi rend="small">心中懊憹</hi></ab>
 <ab xml:id="c011R04" type="entry" n="R04">梔子生薑豉湯<hi rend="small">同上</hi></ab>
 <ab xml:id="c011R05" type="entry" n="R05">梔子厚朴湯<hi rend="small">心煩腹滿｜卧起不安</hi></ab>
-<ab xml:id="c011R06" type="entry" n="R06">小青龍加石膏湯<hi rend="small">肺脹欬而上｜氣煩躁而喘</hi></ab>
+<ab xml:id="c011R06" type="entry" n="R06">小青龍加石膏湯<hi rend="small">肺脹<unclear>欬</unclear>而上｜氣煩躁而喘</hi></ab>
 <ab xml:id="c011R07" type="entry" n="R07">越婢加半夏湯<hi rend="small">肺脹其人喘</hi></ab>
 <ab xml:id="c011R08" type="entry" n="R08">小陷胸湯<hi rend="small">小結胸病正在心下</hi></ab>
 <ab xml:id="c011R09" type="entry" n="R09">括蔞薤白半夏湯<hi rend="small">心痛徹背</hi></ab>
@@ -160,14 +160,14 @@
 <ab xml:id="c011L01" type="entry" n="L01">利</ab>
 <ab xml:id="c011L02" type="entry" n="L02">猪苓湯<hi rend="small">小便不利└汗出多而渴者不可與猪苓湯｜云々猪苓湯復利其小便故也</hi></ab>
 <ab xml:id="c011L03" type="entry" n="L03">五苓散<hi rend="small">小便不利</hi></ab>
-<ab xml:id="c011L04" type="entry" n="L04">茵蔯五苓散<hi rend="small">黃疸</hi></ab>
+<ab xml:id="c011L04" type="entry" n="L04">茵陳五苓散<hi rend="small">黃疸</hi></ab>
 <ab xml:id="c011L05" type="entry" n="L05">苓桂朮甘湯<hi rend="small">短氣有微飲當｜從小便厺之</hi></ab>
 <ab xml:id="c011L06" type="entry" n="L06">茯苓杏仁甘艸湯<hi rend="small">胸中氣塞｜短氣</hi></ab>
 <ab xml:id="c011L07" type="entry" n="L07">葵子茯苓散<hi rend="small">小便不利└方後｜曰小便利則愈</hi></ab>
 <ab xml:id="c011L08" type="entry" n="L08">牡蠣澤瀉散<hi rend="small">從腰以下有水氣└｜方後曰小便利止后服</hi></ab>
 <ab xml:id="c011L09" type="entry" n="L09">澤瀉湯<hi rend="small">苦冒眩</hi></ab>
 <ab xml:id="c011L10" type="entry" n="L10">猪苓散</ab>
-<ab xml:id="c011L11" type="entry" n="L11">茵蔯蒿湯<hi rend="small">小便不利</hi></ab>
+<ab xml:id="c011L11" type="entry" n="L11">茵陳蒿湯<hi rend="small">小便不利</hi></ab>
 <ab xml:id="c011L12" type="entry" n="L12">桂枝厺桂加茯苓白朮湯<hi rend="small">小便不利└方後曰｜小便利則愈</hi></ab>
 <ab xml:id="c011L13" type="entry" n="L13">茯苓甘艸湯<hi rend="small">厥而心下悸者｜宜先治水</hi></ab>
 <ab xml:id="c011L14" type="entry" n="L14">茯苓戎鹽湯<hi rend="small">小便不利</hi></ab>
@@ -175,11 +175,11 @@
 <ab xml:id="c011L16" type="entry" n="L16">腎氣丸<hi rend="small">小便不利└短氣有微飲｜當從小便厺之</hi></ab>
 <ab xml:id="c011L17" type="entry" n="L17">括蔞瞿麥丸<hi rend="small">小便不利└方後曰小便｜利腹中温爲知</hi></ab>
 <pb n="012" facs="https://kokusho.nijl.ac.jp/biblio/300055425/canvas/11"/>
-<ab xml:id="c012R01" type="entry" n="R01">木防已湯<hi rend="small">膈間支飲其人｜喘滿心下痞堅</hi></ab>
+<ab xml:id="c012R01" type="entry" n="R01">木防己湯<hi rend="small">膈間支飲其人｜喘滿心下痞堅</hi></ab>
 <ab xml:id="c012R02" type="entry" n="R02">蒲灰散</ab>
 <ab xml:id="c012R03" type="entry" n="R03">猪膏髮煎</ab>
 <ab xml:id="c012R04" type="entry" n="R04">越婢加朮湯<hi rend="small">裏水云々｜小便不利</hi></ab>
-<ab xml:id="c012R05" type="entry" n="R05">防已茯苓湯<hi rend="small">皮水爲病｜四肢腫</hi></ab>
+<ab xml:id="c012R05" type="entry" n="R05">防己茯苓湯<hi rend="small">皮水爲病｜四肢腫</hi></ab>
 <ab xml:id="c012R06" type="entry" n="R06">滑石白魚散</ab>
 <ab xml:id="c012R07" type="entry" n="R07">越婢湯<hi rend="small">風水</hi></ab>
 <ab xml:id="c012L01" type="entry" n="L01">温</ab>
@@ -196,7 +196,7 @@
 <ab xml:id="c012L12" type="entry" n="L12">白通加猪膽汁湯</ab>
 <ab xml:id="c012L13" type="entry" n="L13">甘艸乾薑湯<hi rend="small">厥</hi></ab>
 <ab xml:id="c012L14" type="entry" n="L14">附子湯<hi rend="small">身體疼痛手足寒└｜其背惡寒</hi></ab>
-<ab xml:id="c012L15" type="entry" n="L15">烏梅丸<hi rend="small">蛔厥</hi></ab>
+<ab xml:id="c012L15" type="entry" n="L15">烏梅丸<hi rend="small">蚘厥</hi></ab>
 <ab xml:id="c012L16" type="entry" n="L16">桂枝厺芍藥加附子湯<hi rend="small">微惡寒</hi></ab>
 <pb n="013" facs="https://kokusho.nijl.ac.jp/biblio/300055425/canvas/12"/>
 <ab xml:id="c013R01" type="entry" n="R01">理中丸<hi rend="small">寒多不用水者└胸上有寒當以丸藥｜温之└方後曰腹中未熱益至三四丸</hi></ab>
@@ -219,7 +219,7 @@
 <pb n="014" facs="https://kokusho.nijl.ac.jp/biblio/300055425/canvas/13"/>
 <ab xml:id="c014L01" type="entry" n="L01">緩</ab>
 <ab xml:id="c014L02" type="entry" n="L02">甘艸湯<hi rend="small">咽痛</hi></ab>
-<ab xml:id="c014L03" type="entry" n="L03">灸甘艸湯<hi rend="small">心動悸</hi></ab>
+<ab xml:id="c014L03" type="entry" n="L03"><unclear>灸</unclear>甘艸湯<hi rend="small">心動悸</hi></ab>
 <ab xml:id="c014L04" type="entry" n="L04">桂枝甘艸湯<hi rend="small">心下悸</hi></ab>
 <ab xml:id="c014L05" type="entry" n="L05">甘麥大棗湯<hi rend="small">喜悲傷</hi></ab>
 <ab xml:id="c014L06" type="entry" n="L06">小建中湯<hi rend="small">腹中急痛└心下悸└｜裏急</hi></ab>
@@ -232,8 +232,8 @@
 <ab xml:id="c015L01" type="entry" n="L01">散</ab>
 <ab xml:id="c015L02" type="entry" n="L02">半夏散<hi rend="small">咽中痛</hi></ab>
 <ab xml:id="c015L03" type="entry" n="L03">小半夏加茯苓湯<hi rend="small">嘔吐心下痞</hi></ab>
-<ab xml:id="c015L04" type="entry" n="L04">生薑半夏湯<hi rend="small">心下憒々然無奈</hi></ab>
-<ab xml:id="c015L05" type="entry" n="L05">半夏厚朴湯<hi rend="small">咽中如有炙臠</hi></ab>
+<ab xml:id="c015L04" type="entry" n="L04">生薑半夏湯<hi rend="small">心下憒〻然無奈</hi></ab>
+<ab xml:id="c015L05" type="entry" n="L05">半夏厚朴湯<hi rend="small">咽中如有<unclear>炙</unclear>臠</hi></ab>
 <ab xml:id="c015L06" type="entry" n="L06">乾薑人參半夏散<hi rend="small">嘔吐不止</hi></ab>
 <ab xml:id="c015L07" type="entry" n="L07">橘皮竹茹湯<hi rend="small">噦逆</hi></ab>
 <ab xml:id="c015L08" type="entry" n="L08">厚朴生薑半夏甘艸人參湯<hi rend="small">腹脹滿</hi></ab>
@@ -250,7 +250,7 @@
 <ab xml:id="c016L04" type="entry" n="L04">桂枝厺芍藥加蜀漆牡蛎龍骨救逆湯<hi rend="small">驚狂卧起｜不安</hi></ab>
 <ab xml:id="c016L05" type="entry" n="L05">柴胡加龍骨牡蛎湯<hi rend="small">胸滿煩驚</hi></ab>
 <ab xml:id="c016L06" type="entry" n="L06">桃花湯<hi rend="small">下利便膿血</hi></ab>
-<ab xml:id="c016L07" type="entry" n="L07">柏葉湯<hi rend="small">吐血不止</hi></ab>
+<ab xml:id="c016L07" type="entry" n="L07">栢葉湯<hi rend="small">吐血不止</hi></ab>
 <ab xml:id="c016L08" type="entry" n="L08">芎歸膠艾湯<hi rend="small">婦人漏下</hi></ab>
 <ab xml:id="c016L09" type="entry" n="L09">天雄散</ab>
 <ab xml:id="c016L10" type="entry" n="L10">赤石脂禹餘糧湯<hi rend="small">利在下焦</hi></ab>
@@ -285,7 +285,7 @@
 <ab xml:id="c019L06" type="entry" n="L06">桂枝加芍藥湯</ab>
 <ab xml:id="c019L07" type="entry" n="L07">桂枝加芍藥生薑各一兩人參三兩新加湯<hi rend="small">身疼脉沉遲</hi></ab>
 <ab xml:id="c019L08" type="entry" n="L08">黃耆桂枝五物湯</ab>
-<ab xml:id="c019L09" type="entry" n="L09">文蛤散</ab>
+<ab xml:id="c019L09" type="entry" n="L09">文<unclear>蛤</unclear>散</ab>
 <ab xml:id="c019L10" type="entry" n="L10">猪膚湯</ab>
 <ab xml:id="c019L11" type="entry" n="L11">麻黃連軺赤小豆湯<hi rend="small">瘀熱有裏</hi></ab>
 <ab xml:id="c019L12" type="entry" n="L12">麻黃杏仁薏苡甘艸湯<hi rend="small">方後曰温覆｜有微汗</hi></ab>
@@ -298,12 +298,12 @@
 <ab xml:id="c020R02" type="entry" n="R02">桂苓五味甘艸湯<hi rend="small">氣衝</hi></ab>
 <ab xml:id="c020R03" type="entry" n="R03">苓甘五味薑辛夏湯<hi rend="small">冒者必嘔</hi></ab>
 <ab xml:id="c020R04" type="entry" n="R04">苓甘薑味辛夏仁黃湯<hi rend="small">面熱如醉└｜利之</hi></ab>
-<ab xml:id="c020R05" type="entry" n="R05">當歸芍藥散<hi rend="small">腹中㽲痛</hi></ab>
+<ab xml:id="c020R05" type="entry" n="R05">當歸芍藥散<hi rend="small">腹中<unclear>㽲</unclear>痛</hi></ab>
 <ab xml:id="c020R06" type="entry" n="R06">温經湯</ab>
 <ab xml:id="c020R07" type="entry" n="R07">白朮散<hi rend="small">妊娠</hi></ab>
 <ab xml:id="c020R08" type="entry" n="R08">蜀漆散</ab>
 <ab xml:id="c020R09" type="entry" n="R09">頭風摩散</ab>
-<ab xml:id="c020R10" type="entry" n="R10">防已地黃湯<hi rend="small">病如狂狀</hi></ab>
+<ab xml:id="c020R10" type="entry" n="R10">防己地黃湯<hi rend="small">病如狂狀</hi></ab>
 <ab xml:id="c020R11" type="entry" n="R11">侯氏黑散</ab>
 <ab xml:id="c020R12" type="entry" n="R12">礬石湯</ab>
 <ab xml:id="c020R13" type="entry" n="R13">茯苓杏仁甘艸湯<hi rend="small">胸痛</hi></ab>
@@ -338,7 +338,7 @@
 <pb n="021" facs="https://kokusho.nijl.ac.jp/biblio/300055425/canvas/20"/>
 <ab xml:id="c021R01" type="entry" n="R01">古今錄驗續命湯<hi rend="small">中風云々方後｜曰當小汗</hi></ab>
 <ab xml:id="c021R02" type="entry" n="R02">近効方朮附湯<hi rend="small">風虛</hi><hi rend="small">方與本｜篇同</hi></ab>
-<ab xml:id="c021R03" type="entry" n="R03">千金方越婢加朮湯<hi rend="small">腠理開汗大泄厲｜風氣下焦脚弱</hi><hi rend="small">方與本｜篇同</hi></ab>
+<ab xml:id="c021R03" type="entry" n="R03">千金方越婢加朮湯<hi rend="small">腠理開汗大泄<unclear>厲</unclear>｜風氣下焦脚弱</hi><hi rend="small">方與本｜篇同</hi></ab>
 <ab xml:id="c021R04" type="entry" n="R04">肘後獺肝散<hi rend="small">冷勞</hi></ab>
 <ab xml:id="c021R05" type="entry" n="R05">千金桂枝厺芍藥加皂莢湯<hi rend="small">肺痿</hi></ab>
 <ab xml:id="c021R06" type="entry" n="R06">外臺桔梗白散<hi rend="small">出濁唾腥臭云々爲肺癰└方後曰病｜在膈上者吐膿血膈下者瀉出</hi></ab>
@@ -348,11 +348,11 @@
 <ab xml:id="c021R10" type="entry" n="R10">外臺烏頭湯<hi rend="small">寒疝腹中絞痛賊風入攻五臟拘急不得｜轉側發作有時使人陰縮手足厥逆</hi></ab>
 <ab xml:id="c021R11" type="entry" n="R11">千金三黃湯<hi rend="small">中風└方後曰大汗</hi></ab>
 <ab xml:id="c021R12" type="entry" n="R12">崔氏八味丸<hi rend="small">脚氣上入｜少腹不仁</hi><hi rend="small">方即腎｜氣丸也</hi></ab>
-<ab xml:id="c021R13" type="entry" n="R13">千金灸甘艸湯<hi rend="small">虛勞└外臺｜曰肺痿</hi><hi rend="small">方與本｜篇同</hi></ab>
+<ab xml:id="c021R13" type="entry" n="R13">千金炙甘艸湯<hi rend="small">虛勞└外臺｜曰肺痿</hi><hi rend="small">方與本｜篇同</hi></ab>
 <ab xml:id="c021R14" type="entry" n="R14">千金生薑甘艸湯<hi rend="small">肺痿</hi></ab>
 <ab xml:id="c021R15" type="entry" n="R15">千金葦莖湯<hi rend="small">肺癰</hi></ab>
 <ab xml:id="c021R16" type="entry" n="R16">外臺走馬湯<hi rend="small">中惡心痛腹脹｜大便不通</hi></ab>
-<ab xml:id="c021R17" type="entry" n="R17">外臺防已黃耆湯<hi rend="small">風水云々腰以下當｜腫及陰難以屈伸｜方與本篇同</hi></ab>
+<ab xml:id="c021R17" type="entry" n="R17">外臺防己黃耆湯<hi rend="small">風水云々腰以下當｜腫及陰難以屈伸｜方與本篇同</hi></ab>
 <ab xml:id="c021L01" type="entry" n="L01">瓜蒂散<hi rend="small">諸黃</hi></ab>
 <ab xml:id="c021L02" type="entry" n="L02">外臺黃芩湯<hi rend="small">乾嘔下利</hi></ab>
 <ab xml:id="c021L03" type="entry" n="L03">千金内補當歸建中湯<hi rend="small">虛羸不足｜腹中刺痛</hi></ab>

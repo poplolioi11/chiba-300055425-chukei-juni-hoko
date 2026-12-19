@@ -2,13 +2,13 @@
 
 權田直助（1809–1887）的《仲景十二法考》從《傷寒論》與《金匱要略》的讀法談起，討論日本醫家如何把張仲景的治法分成十二類。卷首以漢字假名交書，後文將方名與小字注分欄排列，卷末另列附方。這份材料可用於研究漢籍在日本的閱讀史、醫學分類和表格編排。
 
-全冊 23 幅均有圖源定位，提供逐欄及分項閱讀本，含 TXT、JSON、TSV、TEI XML 與 PDF。AI 初錄，尚未逐欄回圖覆核。未經人工全文校訂。
+全冊 23 幅均有圖源定位，提供逐欄及分項閱讀本，含 TXT、JSON、TSV、TEI XML 與 PDF。兩份獨立 AI 讀稿經逐欄回圖裁定，附校訂紀錄。未經人工全文校訂。
 
 In Chūkei jūnihō kō, the Japanese physician Gonda Naosuke (1809–1887) discusses the Shanghan lun and Jingui yaolüe and arranges Zhang Zhongjing’s methods into twelve categories. Japanese introductory prose gives way to tiered lists of formula names, small-print annotations and a supplement. The volume documents how medical classics were read, classified and laid out on the page in Japan.
 
-The dataset maps all 23 frames to the scans, with a source transcription and reading edition in TXT, JSON, TSV, TEI XML and PDF. Initial AI transcription, pending image review. No full human collation.
+The dataset maps all 23 frames to the scans, with a source transcription and reading edition in TXT, JSON, TSV, TEI XML and PDF. Two independent AI readings checked against the image, with a decision log. No full human collation.
 
-**v0.1.0** · [本版 DOI](https://doi.org/10.5281/zenodo.25419140) · [系列 DOI](https://doi.org/10.5281/zenodo.25419139) · [書誌](https://kokusho.nijl.ac.jp/biblio/300055425) · [IIIF](https://kokusho.nijl.ac.jp/biblio/300055425/manifest) · [GitHub](https://github.com/poplolioi11/chiba-300055425-chukei-juni-hoko)
+**v0.2.0** · [本版 DOI](https://doi.org/10.5281/zenodo.25419493) · [系列 DOI](https://doi.org/10.5281/zenodo.25419139) · [書誌](https://kokusho.nijl.ac.jp/biblio/300055425) · [IIIF](https://kokusho.nijl.ac.jp/biblio/300055425/manifest) · [GitHub](https://github.com/poplolioi11/chiba-300055425-chukei-juni-hoko)
 
 ## 閱讀與查證 · Reading and verification
 
@@ -25,13 +25,13 @@ The preface (frames 003–006) is indexed by physical column. From 007, each hea
 ## 檔案與限制 · Files and limitations
 
 - [book.json](book.json) 與 [columns.tsv](columns.tsv) 保存逐欄文字。[book.tei.xml](book.tei.xml) 以 pb 標幅、ab 標欄或項目、hi 標小字、unclear 標暫讀、gap 標未辨。XML 已解析及核對字串，未作專門 TEI schema 認證。
-- [uncertainty.tsv](uncertainty.tsv) 索引 3 組行內標記，offset 自欄首第 0 個 Unicode 碼位起，含編輯符號。另見 [annotations.tsv](annotations.tsv) 所列 23 則逐幅說明，兩表可重疊，不可相加為錯字數。
+- [uncertainty.tsv](uncertainty.tsv) 索引 33 組行內標記，offset 自欄首第 0 個 Unicode 碼位起，含編輯符號。另見 [annotations.tsv](annotations.tsv) 所列 33 則逐幅說明，兩表可重疊，不可相加為錯字數。
 - [frames.tsv](frames.tsv) links each IIIF canvas and the 4800-pixel image used for review. SHA-256 values describe those image bytes. [statistics.json](statistics.json) counts marked spans and notes separately.
-- 初錄版尚無覆核訂正表。
+- [changes.json](changes.json) 列逐題處理與圖像定位，含保留及待核。起點從零起算，定位字串不含〖〗。 [初錄版](../v0.1.0/README.md)
 
 ## Methods
 
-<p>按圖逐面記錄序文直欄及表內項目。變體假名按所讀轉寫。雙行小注以分隔線保留順序，段次是編輯判讀。</p><p>The initial AI reading records prose columns and table entries. Variant kana are transcribed by reading. Small type is separated from the headwords. The sequence of entries reflects editorial judgment.</p>
+<p>兩份 AI 讀稿獨立留存後，逐幅檢查異讀、行款、附注與空面，並記錄裁定。變體假名按所讀轉寫。雙行小注以分隔線保留順序，段次是編輯判讀。</p><p>Two isolated AI readings were retained and checked frame by frame, including annotations and blank faces. Variant kana are transcribed by reading. Small type is separated from the headwords. The sequence of entries reflects editorial judgment.</p>
 
 ## Notes
 
@@ -41,6 +41,6 @@ The preface (frames 003–006) is indexed by physical column. From 007, each hea
 
 ## 引用和訂正 · Citation and corrections
 
-曲宸宇（Chen-Yu Chu）整理。Chu, Chen-Yu (2026). *《仲景十二法考》（權田直助，千葉大學附屬圖書館亥鼻分館，國書 300055425） / Chūkei jūnihō kō — Gonda Naosuke on Zhang Zhongjing's Twelve Methods*. v0.1.0. Zenodo. https://doi.org/10.5281/zenodo.25419140
+曲宸宇（Chen-Yu Chu）整理。Chu, Chen-Yu (2026). *《仲景十二法考》（權田直助，千葉大學附屬圖書館亥鼻分館，國書 300055425） / Chūkei jūnihō kō — Gonda Naosuke on Zhang Zhongjing's Twelve Methods*. v0.2.0. Zenodo. https://doi.org/10.5281/zenodo.25419493
 
 請透過 [GitHub Issues](https://github.com/poplolioi11/chiba-300055425-chukei-juni-hoko/issues) 提供版本、幅欄、現讀、建議讀法與原圖依據。Use the version DOI and column ID to report a correction. See [rights](LICENSE.md).
