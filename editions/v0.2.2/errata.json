@@ -1,0 +1,20 @@
+{
+  "base_version": "0.2.1",
+  "version": "0.2.2",
+  "base_version_doi": "10.5281/zenodo.25692175",
+  "concept_doi": "10.5281/zenodo.25419139",
+  "base_archive_sha256": "ea1955850b64df8f1e5a9e2b94800b1d592eb4c486694e88b871e3d90428f43a",
+  "position_convention": "Zero-based offsets in the previous marked column. End excluded.",
+  "entries": [
+    {
+      "id": "T001",
+      "frame": 10,
+      "unit": "010L14",
+      "layer": "PDF text extraction",
+      "before": "若食入又即吐",
+      "after": "若食入口即吐",
+      "reason": "圖 10 左 14 欄夾註「若食入口即吐」的 PDF 文字層把「口」抽成「又」。已校正複製與搜尋映射，逐頁比對排版稿。逐欄正文、疑讀及原有六項補校均保留。",
+      "source_image": "https://kokusho.nijl.ac.jp/api/iiif/300055425/v4/CBUL/CBUL-11041/CBUL-11041-00009.tif/full/4800,/0/default.jpg"
+    }
+  ]
+}

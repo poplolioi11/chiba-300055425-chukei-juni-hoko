@@ -1,0 +1,30 @@
+{
+  "version": "0.2.2",
+  "checks": [
+    "All reading PDF pages agree with the HTML after whitespace, Latin ligature and margin label handling",
+    "All transcribed columns unchanged"
+  ],
+  "scope": "File consistency only",
+  "format_sha256": {
+    "CITATION.cff": "9573a8ac2cb7e2781fadf0cb8981da3e3bc2c160c7907b20e4bda110b2f07b1f",
+    "LICENSE.md": "6dcfe605a2bdcf07efa1ba5e6099080b935cc2662851976ebfc44df8daf9e9a3",
+    "README.md": "2230d7d6d1df2602b24111f74b81d73f96084da90060d142262bbb036768e8cb",
+    "annotations.tsv": "5a4248a465e2bd35b3747e2a5a66c64f1de66e46d6901042380c2f22fde268e4",
+    "book.json": "3a6f5724d7d33828183e4d48e0b6164605d937290a7f41011cde32759d757969",
+    "book.tei.xml": "2c442efcdd326e877517019081621e0d6786b529cbb6408c3dbab9dfe3287f6e",
+    "changes.json": "0605a9cb618b3374dcdd7ec898def7add14b985e5eb8ed1a7f115b9f955683bd",
+    "columns.tsv": "50f7abb728d8dc0a59c2ba204b3b10ede36333d13af72b8f208108404407a0b9",
+    "columns.txt": "eeac929efc0f4a7b55e29b70b34f0d99dd7973b1917da0ab38b519aa646e9c02",
+    "frames.tsv": "b8644f6bca3dbc16a3b61f44b02c149152410de87af4d851e5232cd9e8553707",
+    "reading.pdf": "320d8f1fc41e567114d01f01aa6cddf846ce607bfaa9fcb164fb21a9bc6232f2",
+    "reading.txt": "8577795b52c5eaa8499155772d0cbb3ed20f664046783811e94556b33ea8e64e",
+    "small-text.tsv": "4a00c3369206c527e8a8066a22d53361c6e6a6d16be1c49b6d7f7982d7621324",
+    "statistics.json": "a10e86fd69cfc3c4256b8f03d21b133f1b9644e8e498cc9b4005d2370f5ecf89",
+    "uncertainty.tsv": "63fb5fa25b652bf39fa28c3e90d8a85d0afb63758e87a7acfb1736fb8b8dad55",
+    "ERRATA-v0.2.1.md": "4bbc84c90d1d2515d128b2c077a34db012e86a9d5355e7d4ba12deaf21faec48",
+    "errata-v0.2.1.json": "bfc80bca917a1142bf37925f0b7b9140f5354c8ec2c2427104ff472d5f0f3e13",
+    "validation-v0.2.1.json": "c54e7b4c201e8e738c728fb75a0099fca30d2d078ea22ff91c58243f88581718",
+    "errata.json": "6e764ee718d977712300d7c9b80d9b8337048df1fd35cf4d1eb272aa138543b8",
+    "ERRATA.md": "8f3be826ae1734659601fa66b612eb06bce2450f4de97032dc4775fcffb5602f"
+  }
+}

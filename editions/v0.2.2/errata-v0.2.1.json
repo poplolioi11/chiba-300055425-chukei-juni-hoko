@@ -1,0 +1,126 @@
+{
+  "base_version": "0.2.0",
+  "version": "0.2.1",
+  "base_version_doi": "10.5281/zenodo.25419493",
+  "concept_doi": "10.5281/zenodo.25419139",
+  "base_archive_sha256": "a25c9d7b9c6d0a03d2241713c4dc99728e0deb54effa1ed1ab0f430db4811429",
+  "editor": "Chu, Chen-Yu",
+  "scope": "Targeted AI review of the cited locations with earlier readings visible. Not human verified.",
+  "position_convention": "Unicode code points from zero in the marked unit of the earlier text. End excluded. Approximate image bounds in pixels, [left, top, right, bottom].",
+  "entries": [
+    {
+      "id": "C001",
+      "frame": 4,
+      "unit": "004R02",
+      "start": 21,
+      "end": 22,
+      "before": "其",
+      "after": "某",
+      "decision": "採用",
+      "reason": "上部似甘，下橫以下有中豎並向左右分筆，與本幅「其半」下部兩點分開的寫法相異。同書「某脉證」「某方」可互校。",
+      "source_image_sha256": "1109c75a660d483c11bd9abc2d6848794323e236ed4afbe7891f64b0f6d8e5c1",
+      "source_image": "https://kokusho.nijl.ac.jp/api/iiif/300055425/v4/CBUL/CBUL-11041/CBUL-11041-00003.tif/full/4800,/0/default.jpg",
+      "bbox_xyxy": [
+        3702,
+        2274,
+        3915,
+        2817
+      ]
+    },
+    {
+      "id": "C002",
+      "frame": 4,
+      "unit": "004R03",
+      "start": 0,
+      "end": 1,
+      "before": "其",
+      "after": "某",
+      "decision": "採用",
+      "reason": "上部似甘，下橫以下有中豎並向左右分筆，與本幅「其半」下部兩點分開的寫法相異。同書「某脉證」「某方」可互校。",
+      "source_image_sha256": "1109c75a660d483c11bd9abc2d6848794323e236ed4afbe7891f64b0f6d8e5c1",
+      "source_image": "https://kokusho.nijl.ac.jp/api/iiif/300055425/v4/CBUL/CBUL-11041/CBUL-11041-00003.tif/full/4800,/0/default.jpg",
+      "bbox_xyxy": [
+        3532,
+        454,
+        3750,
+        1008
+      ]
+    },
+    {
+      "id": "C003",
+      "frame": 4,
+      "unit": "004R04",
+      "start": 15,
+      "end": 16,
+      "before": "其",
+      "after": "某",
+      "decision": "採用",
+      "reason": "上部似甘，下橫以下有中豎並向左右分筆，與本幅「其半」下部兩點分開的寫法相異。同書「某脉證」「某方」可互校。",
+      "source_image_sha256": "1109c75a660d483c11bd9abc2d6848794323e236ed4afbe7891f64b0f6d8e5c1",
+      "source_image": "https://kokusho.nijl.ac.jp/api/iiif/300055425/v4/CBUL/CBUL-11041/CBUL-11041-00003.tif/full/4800,/0/default.jpg",
+      "bbox_xyxy": [
+        3358,
+        1701,
+        3580,
+        2266
+      ]
+    },
+    {
+      "id": "C004",
+      "frame": 4,
+      "unit": "004R04",
+      "start": 22,
+      "end": 23,
+      "before": "其",
+      "after": "某",
+      "decision": "採用",
+      "reason": "上部似甘，下橫以下有中豎並向左右分筆，與本幅「其半」下部兩點分開的寫法相異。同書「某脉證」「某方」可互校。",
+      "source_image_sha256": "1109c75a660d483c11bd9abc2d6848794323e236ed4afbe7891f64b0f6d8e5c1",
+      "source_image": "https://kokusho.nijl.ac.jp/api/iiif/300055425/v4/CBUL/CBUL-11041/CBUL-11041-00003.tif/full/4800,/0/default.jpg",
+      "bbox_xyxy": [
+        3358,
+        2279,
+        3580,
+        2843
+      ]
+    },
+    {
+      "id": "C005",
+      "frame": 4,
+      "unit": "004L07",
+      "start": 14,
+      "end": 15,
+      "before": "其",
+      "after": "某",
+      "decision": "採用",
+      "reason": "上部似甘，下橫以下有中豎並向左右分筆，與本幅「其半」下部兩點分開的寫法相異。同書「某脉證」「某方」可互校。",
+      "source_image_sha256": "1109c75a660d483c11bd9abc2d6848794323e236ed4afbe7891f64b0f6d8e5c1",
+      "source_image": "https://kokusho.nijl.ac.jp/api/iiif/300055425/v4/CBUL/CBUL-11041/CBUL-11041-00003.tif/full/4800,/0/default.jpg",
+      "bbox_xyxy": [
+        991,
+        1685,
+        1213,
+        2250
+      ]
+    },
+    {
+      "id": "C006",
+      "frame": 4,
+      "unit": "004L07",
+      "start": 18,
+      "end": 19,
+      "before": "其",
+      "after": "某",
+      "decision": "採用",
+      "reason": "上部似甘，下橫以下有中豎並向左右分筆，與本幅「其半」下部兩點分開的寫法相異。同書「某脉證」「某方」可互校。",
+      "source_image_sha256": "1109c75a660d483c11bd9abc2d6848794323e236ed4afbe7891f64b0f6d8e5c1",
+      "source_image": "https://kokusho.nijl.ac.jp/api/iiif/300055425/v4/CBUL/CBUL-11041/CBUL-11041-00003.tif/full/4800,/0/default.jpg",
+      "bbox_xyxy": [
+        991,
+        2083,
+        1213,
+        2648
+      ]
+    }
+  ]
+}

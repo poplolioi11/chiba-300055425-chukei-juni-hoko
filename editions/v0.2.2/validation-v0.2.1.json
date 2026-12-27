@@ -1,0 +1,22 @@
+{
+  "version": "0.2.1",
+  "columns": 339,
+  "entries": 6,
+  "checks": [
+    "All columns agree in JSON, text and XML",
+    "XML is well formed and identifiers are unique",
+    "Only listed passages changed in page data",
+    "Previous archive checksum and license verified",
+    "Reading PDF text at the changed passages and TSV verified"
+  ],
+  "scope": "File consistency only. No claim of human review or TEI schema conformance.",
+  "format_sha256": {
+    "book.json": "0fc0df86e61b0fb9b25ff09ecae7cb9cdc7244afd899d77f4ba821715198672b",
+    "book.tei.xml": "5d2c5e00f205b3e7e438c48afe39e08c0039b1ef8a039dd8c526a45ec343931f",
+    "columns.txt": "eeac929efc0f4a7b55e29b70b34f0d99dd7973b1917da0ab38b519aa646e9c02",
+    "columns.tsv": "50f7abb728d8dc0a59c2ba204b3b10ede36333d13af72b8f208108404407a0b9",
+    "reading.txt": "8577795b52c5eaa8499155772d0cbb3ed20f664046783811e94556b33ea8e64e",
+    "reading.pdf": "d34fdf007d22a9927bc88e37a8155b29e678ec2fe4cb062a900d05775049c060",
+    "errata.json": "bfc80bca917a1142bf37925f0b7b9140f5354c8ec2c2427104ff472d5f0f3e13"
+  }
+}
